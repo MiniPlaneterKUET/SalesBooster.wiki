@@ -5,3 +5,6 @@
 
 ## Charts (Target v Sales)
 * [Chart library](https://github.com/PhilJay/MPAndroidChart)
+
+## Arc Layout
+*[Arc layout for Main Activity](https://github.com/ogaclejapan/ArcLayout)
