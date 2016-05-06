@@ -11,3 +11,7 @@
 
 ## ListViews
 * [ListView article](http://www.vogella.com/tutorials/AndroidListView/article.html)
+
+
+## SQLite and JSON
+* [Convert SQLite to JSON](http://stackoverflow.com/questions/14540908/android-trying-to-create-a-json-file-from-sqlite-database-entries)
