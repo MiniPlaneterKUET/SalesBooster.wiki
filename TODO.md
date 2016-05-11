@@ -22,7 +22,7 @@
 ![viewclients](http://i.imgur.com/ifjIRVz.jpg)
 
 ## Dialog Builder Library
-![dialog](https://github.com/afollestad/material-dialogs)
+[dialog](https://github.com/afollestad/material-dialogs)
 
 ## Target V Sales Pie Chart
 [Helpful resource](https://github.com/PhilJay/MPAndroidChart)
